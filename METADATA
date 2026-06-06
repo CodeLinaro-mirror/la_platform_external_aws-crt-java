@@ -5,13 +5,12 @@ description:
 third_party {
   homepage: "https://github.com/awslabs/aws-crt-java"
   identifier {
-    type: "GIT"
+    type: "Git"
     value: "https://github.com/awslabs/aws-crt-java.git"
-    version: "v0.29.10"
+    version: "71263757a822f4f0f6a8408394e4eabc62793a98"
+    closest_version: "v0.29.10"
     primary_source: true
   }
-  version: "v0.29.10"
   last_upgrade_date { year: 2024 month: 2 day: 19 }
   license_type: NOTICE
 }
-
